@@ -1,0 +1,72 @@
+body{
+    cursor: url(../images/cursorchik.png), auto;
+}
+
+
+marquee {
+    position: absolute;
+    color: aliceblue;
+    font-size: 1.5vw;
+    margin-top: 1vw;
+}
+.minibar{
+    width: 100vw;
+    height: 3vw;
+    position: relative;
+    overflow-x: hidden;
+    background-color: palevioletred;
+}
+
+.menubar{
+    width: 100vw;
+    height: 6vw;
+    position: relative;
+    overflow-x: hidden;
+    background:#E7ACCF;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+}
+
+.menubar > a {
+    text-decoration: none; 
+    color: #000000; 
+    font-size: 3vw; 
+    font-weight: normal;
+    position: relative;
+    width: 11vw;
+    height: 4vw;
+    margin-top: 1.5vw;
+    margin-left: 6vw;
+    white-space: nowrap; 
+}
+
+.menubar > a:hover{
+    color: aliceblue;
+    cursor: url(../images/bigdi.png), auto;
+}
+
+.li-list li a {
+    text-decoration: none; 
+    color: #000000; 
+    font-size: 1.7vw; 
+    font-family: sans-serif;
+    position: relative;
+}
+.li-list li a:hover{
+    color: aliceblue;
+    cursor: url(../images/bigdi.png), auto;
+}
+.li-list {
+    display: flex; 
+    gap: 1vw; 
+    list-style: none; 
+    align-items: center;
+    padding: 0;
+    margin-top: 1vw;
+}
+.list_container{
+position: relative;
+display: flex;
+margin-right: 50vw;
+}
